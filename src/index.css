@@ -1,0 +1,354 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: rgb(1, 1, 32);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body{
+  padding: 0;
+  margin: 0;
+}
+.Navbar-container{
+width: 100%;
+position: fixed;
+bottom: 0;
+background-color: rgb(1, 1, 32);
+color: rgb(226, 221, 221);
+font-size: 16px;
+display: flex;
+justify-content: space-;
+align-items: center;
+padding-top: 20px;
+padding-bottom: 20px;
+gap: 32px;
+}
+.Navbar-child-container{
+ max-width: 1280px;
+  margin: 0 auto;
+}
+a{
+  text-decoration: none;
+}
+
+.link-container{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-weight: 500;
+  font-size:16px;
+  color: rgb(167, 167, 167);
+}
+
+.link-container:active{
+  color: aqua;
+}
+
+.Navbar .icon:active{
+color: aqua;
+}
+
+.Navbar .icon:hover{
+  color: aqua;
+}
+.hero-container-image{
+  position: relative;
+  width: 100%;
+  height: auto;
+  text-align: center;
+  background: url('./assets/img.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  aspect-ratio: 4 / 1;
+}
+
+
+.hero-container-image::before{
+content: '';
+position: absolute;
+left: 0;
+top: 0;
+width: 100%;
+height: 100%;
+background: rgba(0, 0, 0, 0.6);
+}
+.hero-text-container{
+  display: flex;
+  flex-direction: column;
+  gap: -200px;
+  margin-top: 2em;
+}
+
+.Hero-text-1{
+  font-size:40px;
+  letter-spacing: -0.05em;
+}
+
+.Hero-text-2{
+  margin-top: -1.3em;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.hero-inner-container{
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+  margin: 0 auto;
+}
+
+.Logo{
+  position:absolute;
+  top: 0;
+  width: 100%;
+  padding:.5em;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  font-size: 20px;
+  font-weight: 900;
+}
+
+.InputTab-container{
+  position: sticky;
+  top: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+   background: rgb(1, 1, 32);
+   width: 100%;
+   max-width: 30em;
+}
+
+.InputTab-container .InputTab{
+  position:relative;
+  top: .1em;
+  align-items: center;
+  flex: 1;
+  min-width: 86%;
+  padding: .9em;
+  margin: .7em;
+  border-radius: 10px;
+  border: 2px solid rgb(181, 179, 179);
+  letter-spacing: 1px;
+  background-color: rgb(1, 1, 32);
+  font-size: 1.2rem;
+}
+
+/* .InputTab-container .SubmitBtn{
+  padding: 1.3em;
+  border-radius:10px;
+  color: aqua;
+  flex: 1;
+  width: 20%;
+  border: 1px solid white;
+  background-color: rgb(1, 1, 32);
+} */
+
+.InputTab:active{
+  outline: aqua;
+  border: 2px solid aqua;
+}
+.movie-keywords-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  color: rgb(1, 1, 32);
+  padding: .5em;
+}
+
+.movie-keywords-container button{
+  padding: .5em;
+  border: 10px;
+  flex: 1;
+  margin: .05em;
+  background-color: aqua;
+  color: rgb(1, 1, 32);
+  text-align: center;
+  font-size: 18px;
+  min-height: 44px;
+  font-weight: 600;
+}
+.movie-collection{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+.moviePoster{
+  width:12em;
+  flex:1;
+}
+
+.movie-title{
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-clamp: 2;
+}
+.headline{
+  font-size:1.4rem;
+  margin-left: .5em;
+  font-weight: 600;
+}
+.see-more-btn{
+  font-size: 18px;
+  font-weight: 600;
+  color: aqua;
+  letter-spacing: 0.025em;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+.see-more-container{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.see-more-btn:hover{
+letter-spacing: 0.05em;
+color: #67e8f9;
+}
+footer{
+  text-align: center;
+  background-color:black;
+  padding: 0em;
+}
+
+/***** Discover Page ****/
+.Discover-container{
+  padding: 0;
+  margin: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  /* i made all text black in a white background here incase of changing it back. */
+  color: black;
+  width:100%;
+  height: 100vh;
+
+}
+
+.Input-Discoverbar-container{
+position: sticky;
+top: 0;
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 10px;
+padding: 1em;
+background-color: rgb(1, 1, 32);
+}
+
+.Input-Discoverbar-container .InputBarForText{
+  padding: 1em;
+  flex:1;
+  border: 1px solid aqua;
+  border-radius: 10px;
+  letter-spacing: 1px;
+  background-color: rgb(1, 1, 32);
+  outline-color: rgb(1, 1, 32);
+}
+.Input-Discoverbar-container .InputBarSubmitBtn{
+  padding: .7em;
+  font-size:1em;
+  background-color: aqua;
+  color: rgb(1, 1, 32);
+  border: 1px solid rgb(1, 1, 32);
+  border-radius:10px;
+  font-weight: 600;
+}
+
+.movieCategories{
+ display: flex;
+ flex-direction: row;
+ justify-content: center;
+ align-items: center;
+ overflow: auto;
+ width: 100%;
+ text-align: center;
+ border-bottom: 1px solid aqua;
+  
+}
+.movieCategories .movieTag{
+  text-align: center;
+  padding: .3em .35em;
+  margin: .3em;
+  overflow: auto;
+  border-radius: 5px;
+  text-align: center;
+  background-color: aqua;
+  color: black;
+  font-weight: 500;
+  margin-bottom: .7em;
+
+}
+
+.movieImageTag{
+  width: 150px;
+  aspect-ratio: 1 /1;
+  object-fit: none;
+}
+
+.movie-categories-container{
+  display: grid;
+  grid-template-rows:repeat(3,minmax(2fr,auto));
+  gap: 10px;
+}
+
+.movie-category{
+  display: flex;
+  flex-direction: row;
+  overflow: auto;
+  gap: 1em;
+  margin-left: .6em;
+  text-align: center;
+}
+
+.See-more-movie-category-btn{
+border-radius: 50%;
+font-size: 1em;
+text-align: center;
+}
+.category-container{
+  overflow: auto;
+}
+.category-container h2{
+  margin-left: .3em;
+}
+
+link{
+  background-color: red;
+  color: red;
+}
+
+.footer-container{
+  display: block;
+  background-color: green;
+  margin-bottom: 5.9em;
+}
+
+.footer-icons-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.icon{
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  align-items: center;
+}
